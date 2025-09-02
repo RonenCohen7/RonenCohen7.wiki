@@ -1,6 +1,5 @@
-# Welcome to My World – Project Wiki
 
-This Wiki accompanies the live demo of my portfolio site: [Live Preview](https://ronencohen7.github.io/pro_web/)
+This Wiki my portfolio site: [Live Preview](https://ronencohen7.github.io/pro_web/)
 
 Here you’ll find:
 - [About the Project](./About)
